@@ -1,0 +1,25 @@
+%! TEX root = ./resume.tex
+\documentclass[11pt]{article}
+
+\input{../sections/config.tex}
+
+\newcommand{\resumejobtitle}{Frontend Engineer (React.js / React Native)}
+
+\pagestyle{empty}
+\begin{document}
+\thispagestyle{empty}
+
+\input{../sections/header.tex}
+
+% 1. Master Experience (Uses \import to safely resolve child files)
+\import{../sections/}{professional-experience.tex}
+
+
+
+% 2. Master Projects (Must use \import too because of internal subimports!)
+\import{../sections/}{project.tex}
+
+% 3. Standard Sections (Safe to use \input because they have no child dependencies)
+\input{../sections/education.tex}
+
+\end{document}

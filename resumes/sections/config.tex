@@ -1,0 +1,69 @@
+\usepackage[margin=0.5in]{geometry}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fontawesome5}
+\usepackage{graphicx}
+\usepackage{fontspec}
+\usepackage{enumitem}
+\usepackage{import}
+
+% Method 1: Try finding it by its exact system name
+\setmainfont{Carlito}
+
+
+% --- GLOBAL SPACING VARIABLES ---
+\newlength{\sectionTitleSpace}   % Space between Title and Horizontal Rule
+\newlength{\sectionContentSpace} % Space between Horizontal Rule and Text
+\newlength{\sectionBlockSpace}   % Space between different major sections
+
+\setlength{\sectionTitleSpace}{0.2em}   % Gap between Title and Hrule
+\setlength{\sectionContentSpace}{0.4em} % Gap between Hrule and Text Content
+\setlength{\sectionBlockSpace}{0.8em}   % Gap between major layout blocks
+
+\setlist[itemize]{
+    leftmargin=*,
+    topsep=0pt,
+    partopsep=0pt,
+    parsep=0pt,
+    itemsep=3pt % Tighter padding between project/experience metrics
+}
+
+% --- REUSABLE EXPERIENCE JOB ENTRY COMMAND ---
+\newcommand{\resumeJob}[4]{%
+    \noindent\textbf{#1} (\textit{#3})%
+    \hfill #2 \textbar\ \textit{#4}\par
+}
+
+% --- REUSABLE SKILL GROUP ENTRY COMMAND ---
+\newcommand{\resumeSkillGroup}[2]{%
+    \noindent\textbf{#1:} #2\par%
+}
+
+% --- REUSABLE EDUCATION ENTRY COMMAND ---
+\newcommand{\resumeEducation}[4]{
+    \noindent \textbf{#1} --- #3 \hfill \textit{#2} \;|\; \textit{#4}\par
+    \vspace{0.6em}
+}
+
+% --- REUSABLE PROJECT ENTRY COMMAND ---
+\newcommand{\resumeProject}[3]{
+    \noindent \textbf{#1} \hfill \textit{#2} \\
+    \noindent \textit{#3} \par
+    \vspace{0.3em}
+}
+
+% --------------------------------
+
+% NOTE: If it still throws errors on recompile, comment out the line above
+% and uncomment the line below to use standard system Arial (looks identical on resumes):
+% \setmainfont{Arial}
+% -------------------------------------
+
+% --- DEFINE YOUR VARIABLES HERE ---
+\newcommand{\resumename}{Sachin Rajyaguru}
+\newcommand{\resumeemail}{rajyagurusachin1999@gmail.com}
+\newcommand{\resumephone}{+91 96380 65216}
+\newcommand{\resumewhatapp}{919638065216}
+\newcommand{\resumelocation}{Bengaluru, Karnataka}
+\newcommand{\resumelinkedin}{sachin-rajyaguru}
+% ----------------------------------
