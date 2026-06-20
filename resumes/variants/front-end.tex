@@ -1,6 +1,19 @@
-\documentclass{article}
+\documentclass[11pt]{article}
 
 \input{../sections/config.tex}
+
+
+\setlength{\sectionTitleSpace}{0.2em}   % Gap between Title and Hrule
+\setlength{\sectionContentSpace}{0.4em} % Gap between Hrule and Text Content
+\setlength{\sectionBlockSpace}{0.8em}   % Gap between major layout blocks
+
+\setlist[itemize]{
+    leftmargin=*,
+    topsep=0pt,
+    partopsep=0pt,
+    parsep=0pt,
+    itemsep=3pt % Tighter padding between project/experience metrics
+}
 
 \newcommand{\resumejobtitle}{Senior Software Engineer, Frontend}
 \pagestyle{empty}

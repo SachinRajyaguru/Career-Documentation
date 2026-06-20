@@ -1,0 +1,129 @@
+%! TEX root = ./resume.tex
+
+% Base document configuration
+\documentclass[11pt]{article}
+
+% Shared packages, macros, styling, colors, fonts, custom commands
+\input{../sections/config.tex}
+
+% Resume variant title (used for filename, metadata, or custom headers)
+\newcommand{\resumejobtitle}{Senior Product Engineer}
+
+% ------------------------------------------------------------------
+% Layout Spacing Configuration
+% ------------------------------------------------------------------
+
+% Space between section title and horizontal rule
+\setlength{\sectionTitleSpace}{0.3em}
+
+% Space between horizontal rule and section content
+\setlength{\sectionContentSpace}{0.3em}
+
+% Space between major resume sections
+\setlength{\sectionBlockSpace}{0.5em}
+
+% ------------------------------------------------------------------
+% List Formatting
+% ------------------------------------------------------------------
+
+\setlist[itemize]{
+    leftmargin=*,      % Align bullets with surrounding content
+    topsep=0pt,        % No extra space before/after list
+    partopsep=0pt,     % No additional paragraph spacing
+    parsep=0pt,        % No spacing between paragraphs inside items
+    itemsep=2pt      % Space between bullet points
+}
+
+% ------------------------------------------------------------------
+% Page Configuration
+% ------------------------------------------------------------------
+
+% Remove page numbers globally
+\pagestyle{empty}
+
+\begin{document}
+
+% Ensure first page also has no page number
+\thispagestyle{empty}
+
+% ------------------------------------------------------------------
+% Resume Content Starts Here
+% ------------------------------------------------------------------
+
+\input{../sections/header.tex}
+
+\noindent {\large \textbf{Profile}}
+\vspace{\sectionTitleSpace}
+\hrule
+\vspace{\sectionContentSpace}
+\noindent Software Engineer with 5+ years of experience building web and mobile applications using TypeScript, JavaScript, React, React Native, GraphQL, and modern frontend architectures. Experienced in developing production-grade features, debugging complex systems, improving application performance, and collaborating across product, engineering, and business teams. Actively leveraging AI-assisted development workflows including Claude Code, GPT, and Gemini to accelerate software delivery, testing, and problem solving.
+
+\vspace{\sectionBlockSpace}
+
+\noindent {\large \textbf{Technical Skills}}
+\vspace{\sectionTitleSpace}
+\hrule
+\vspace{\sectionContentSpace}
+
+\resumeSkillGroup{Languages}{TypeScript, JavaScript}
+\resumeSkillGroup{Frontend}{React.js, Next.js, React Native, HTML5, CSS3}
+\resumeSkillGroup{Backend}{Node.js, Express.js}
+\resumeSkillGroup{APIs \& Data}{REST APIs, GraphQL, Socket.io}
+\resumeSkillGroup{State Management}{Redux Toolkit, Redux, Context API}
+\resumeSkillGroup{Mobile}{iOS, Android, React Native New Architecture (Fabric, TurboModules)}
+\resumeSkillGroup{Authentication \& Security}{OAuth2, JWT, Session Management, Secure Coding Practices, SonarQube, Veracode, Snyk, SAST, DAST}
+\resumeSkillGroup{Payments \& Integrations}{VGS, Tilled, Authorize.Net, POS Systems, Printers, Scanners}
+\resumeSkillGroup{Monitoring \& Debugging}{Azure Application Insights, Firebase Crashlytics, Flipper, Logcat}
+\resumeSkillGroup{AI-Assisted Engineering}{Claude Code, OpenAI GPT Models, Gemini, Prompt Engineering, LLM-Driven Development Workflows}
+\resumeSkillGroup{Tools}{Git, VS Code, Postman}
+\vspace{\sectionBlockSpace}
+
+% 1. Master Experience (Uses \import to safely resolve child files)
+\noindent {\large \textbf{Professional Experience}}
+\vspace{\sectionTitleSpace}
+\hrule
+\vspace{\sectionContentSpace}
+
+% --- TCS / Paypal ---
+\input{../sections/exp-tcs-paypal.tex}
+\vspace{0.8em}
+
+% --- TCS / SHELL ---
+\input{../sections/exp-tcs-shell.tex}
+\vspace{0.8em}
+
+% --- LATITUDE ---
+\resumeJob{Latitude Technolabs Pvt. Ltd.}{05/2023 -- 07/2024}{React Native Developer}{Ahmedabad, Gujarat}
+\begin{itemize}
+\item Developed and maintained multiple cross-platform applications using React Native, TypeScript, and modern React patterns, delivering scalable and maintainable solutions for iOS and Android.
+\item Upgraded multiple React Native applications from legacy architectures to newer framework versions and the New React Native Architecture, resolving dependency conflicts, compatibility issues, and technical debt.
+\item Designed and integrated REST and GraphQL-based services, authentication workflows, payment systems, and real-time Socket.io features to support complex business requirements.
+\item Collaborated with product managers, designers, backend engineers, and QA teams throughout the development lifecycle, from requirements analysis and estimation to deployment and production support.
+\item Reduced application crash rates by \textasciitilde15--2\% through Firebase Crashlytics monitoring, root-cause analysis, performance optimization, and proactive issue resolution.
+\end{itemize}
+
+
+% --- HYPERLINK ---
+\input{../sections/exp-hyperlink.tex}
+\vspace{\sectionBlockSpace}
+
+\newpage
+% 2. Master Projects (Must use \import too because of internal subimports!)
+% ==========================================
+% PROJECTS SECTION
+% ==========================================
+\noindent {\large \textbf{Projects}}
+\vspace{\sectionTitleSpace}
+\hrule
+\vspace{\sectionContentSpace}
+
+\input{../sections/project-bnpl.tex}
+\vspace{0.8em}
+\input{../sections/project-personal-chief-of-staff.tex}
+\vspace{\sectionBlockSpace}
+
+
+% 3. Standard Sections (Safe to use \input because they have no child dependencies)
+\input{../sections/education.tex}
+
+\end{document}

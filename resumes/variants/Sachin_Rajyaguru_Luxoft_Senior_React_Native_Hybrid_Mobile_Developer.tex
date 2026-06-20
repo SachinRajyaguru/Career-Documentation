@@ -1,0 +1,102 @@
+%! TEX root = ./resume.tex
+
+% Base document configuration
+\documentclass[11pt]{article}
+
+% Shared packages, macros, styling, colors, fonts, custom commands
+\input{../sections/config.tex}
+
+% Resume variant title (used for filename, metadata, or custom headers)
+\newcommand{\resumejobtitle}{Senior React Native Mobile Engineer}
+
+% ------------------------------------------------------------------
+% Layout Spacing Configuration
+% ------------------------------------------------------------------
+
+% Space between section title and horizontal rule
+\setlength{\sectionTitleSpace}{0.3em}
+
+% Space between horizontal rule and section content
+\setlength{\sectionContentSpace}{0.3em}
+
+% Space between major resume sections
+\setlength{\sectionBlockSpace}{0.5em}
+
+% ------------------------------------------------------------------
+% List Formatting
+% ------------------------------------------------------------------
+
+\setlist[itemize]{
+    leftmargin=*,      % Align bullets with surrounding content
+    topsep=0pt,        % No extra space before/after list
+    partopsep=0pt,     % No additional paragraph spacing
+    parsep=0pt,        % No spacing between paragraphs inside items
+    itemsep=2.2pt      % Space between bullet points
+}
+
+% ------------------------------------------------------------------
+% Page Configuration
+% ------------------------------------------------------------------
+
+% Remove page numbers globally
+\pagestyle{empty}
+
+\begin{document}
+
+% Ensure first page also has no page number
+\thispagestyle{empty}
+
+% ------------------------------------------------------------------
+% Resume Content Starts Here
+% ------------------------------------------------------------------
+
+\input{../sections/header.tex}
+
+\noindent {\large \textbf{Profile}}
+\vspace{\sectionTitleSpace}
+\hrule
+\vspace{\sectionContentSpace}
+\noindent Senior React Native Mobile Engineer with 5+ years of experience building and maintaining cross-platform iOS and Android applications using React Native, TypeScript, and modern React. Experienced in payment integrations, API-driven architectures, production reliability, performance optimization, and large-scale enterprise applications. Proven track record resolving critical production incidents, improving application stability, and delivering secure, scalable mobile solutions across global organizations including PayPal and Shell.
+\vspace{\sectionBlockSpace}
+
+
+% 1. Master Experience (Uses \import to safely resolve child files)
+\noindent {\large \textbf{Professional Experience}}
+\vspace{\sectionTitleSpace}
+\hrule
+\vspace{\sectionContentSpace}
+
+% --- TCS / Paypal ---
+\input{../sections/exp-tcs-paypal.tex}
+\vspace{0.8em}
+
+% --- TCS / SHELL ---
+\input{../sections/exp-tcs-shell.tex}
+\vspace{0.8em}
+
+% --- LATITUDE ---
+\resumeJob{Latitude Technolabs Pvt. Ltd.}{05/2023 -- 07/2024}{React Native Developer}{Ahmedabad, Gujarat}
+\begin{itemize}
+\item Developed, delivered and upgraded cross-platform React Native applications for iOS and Android using TypeScript, enabling rapid feature delivery and consistent user experiences across mobile platforms.
+\item Implemented OAuth2 and JWT-based authentication workflows, including token refresh and session lifecycle management, improving application security and ensuring reliable user access.
+\item Integrated payment gateways (VGS, Tilled, Authorize.Net) and business-critical hardware solutions including POS devices, printers, and scanners, enabling secure transaction processing and operational automation.
+\item Contributed to CI/CD automation and security compliance initiatives by resolving findings from SonarQube and improving code quality and reducing security risks before release.
+\item Modernized multiple React Native applications by upgrading framework versions and migrating from legacy architecture to the New React Native Architecture (Fabric and TurboModules), reducing technical debt, improving maintainability, and enabling adoption of modern React Native capabilities.
+\item Reduced application crash rates by \textasciitilde15-20\% through Firebase Crashlytics monitoring, root-cause analysis, and targeted performance optimizations, improving application stability and user experience.
+\end{itemize}
+
+\vspace{0.8em}
+
+% --- HYPERLINK ---
+\input{../sections/exp-hyperlink.tex}
+\vspace{\sectionBlockSpace}
+
+
+
+% 2. Master Projects (Must use \import too because of internal subimports!)
+\import{../sections/}{project.tex}
+
+% 3. Standard Sections (Safe to use \input because they have no child dependencies)
+\input{../sections/education.tex}
+
+\end{document}
